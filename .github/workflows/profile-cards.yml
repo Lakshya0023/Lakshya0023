@@ -1,0 +1,28 @@
+name: profile summary cards
+
+# Builds the stats cards shown in README.md and commits them to
+# profile-summary-card-output/. Runs daily, on demand, and when this file changes.
+on:
+  schedule:
+    - cron: "30 0 * * *"   # once a day
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/profile-cards.yml
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          UTC_OFFSET: 5.5
