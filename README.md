@@ -5,14 +5,14 @@
 </div>
 
 <div align="center">
-  <a href="https://lakshya0023.github.io/lakshya-portfolio/">
+  <a href="https://lakshya-portfolio-three-psi.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=00C97B&center=true&vCenter=true&width=760&lines=whoami+%3D%3E+Lakshya+Gupta;role+%3D+%22CSE+(Cybersecurity)+%40+VIT+Vellore%22;shipping+%3D+%22AI+agents+%C2%B7+security+tools+%C2%B7+full-stack%22;latest+%3D+%22Kavach+AI%3A+a+privacy+gateway+for+LLMs%22;status+%3D+%22open+to+internships+2026-27%22" alt="whoami: Lakshya Gupta, CSE (Cybersecurity) at VIT Vellore, shipping AI agents, security tools and full-stack systems" />
   </a>
 
 **I build AI tools that make software and systems safer:<br/>privacy gateways, vulnerability scanners and agents that ask a human before they act.**
 
-<a href="https://lakshya0023.github.io/lakshya-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore_my_3D_world-00C97B?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
-<a href="https://lakshya0023.github.io/lakshya-portfolio/Lakshya_Gupta_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-00C97B?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=0d1117" alt="Resume" /></a>
+<a href="https://lakshya-portfolio-three-psi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_my_3D_world-00C97B?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
+<a href="https://lakshya-portfolio-three-psi.vercel.app/Lakshya_Gupta_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-00C97B?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=0d1117" alt="Resume" /></a>
 <a href="https://www.linkedin.com/in/lakshya-gupta-894483432/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" /></a>
 <a href="mailto:lakshyagupta5511@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-00C97B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 
@@ -99,7 +99,7 @@ Uptime:    shipping AI systems & hackathon builds
 | 📦 **Warehouse & Supply Chain**<br/><sub>Full stack · Databases</sub> | Multi-warehouse inventory with purchase orders, sales, shipments, stock alerts and transaction-safe updates. | Flask · PostgreSQL | [Live](https://dbproject-ten.vercel.app/) · [Code](https://github.com/Lakshya0023/db_project) |
 
 <div align="center">
-  <sub>Want the fun version? Ride through my projects in a <a href="https://lakshya0023.github.io/lakshya-portfolio/"><b>3D world</b></a>.</sub>
+  <sub>Want the fun version? Ride through my projects in a <a href="https://lakshya-portfolio-three-psi.vercel.app/"><b>3D world</b></a>.</sub>
 </div>
 
 <br/>
@@ -188,7 +188,7 @@ ask_me:     AI agents, Kubernetes, security tooling, Python backends
 
 ### Hiring for an internship, or building something interesting?
 
-**[Email me](mailto:lakshyagupta5511@gmail.com) &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/lakshya-gupta-894483432/) &nbsp;·&nbsp; [See my portfolio](https://lakshya0023.github.io/lakshya-portfolio/)**
+**[Email me](mailto:lakshyagupta5511@gmail.com) &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/lakshya-gupta-894483432/) &nbsp;·&nbsp; [See my portfolio](https://lakshya-portfolio-three-psi.vercel.app/)**
 
 *"Everything was fine until someone pushed it to main..."*
 
