@@ -44,7 +44,7 @@ Uptime:    shipping AI systems & hackathon builds
 </picture>
 </a>
 
-<sub>Every building is a day I shipped: the taller it is, the busier the day. Parks are rest days. The city rebuilds itself daily.</sub>
+<sub>Every building is a day I shipped: the taller it is, the busier the day. Parks are rest days, and the crane marks today's building site. The city redraws itself daily.</sub>
 
 </div>
 

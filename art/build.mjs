@@ -19,7 +19,8 @@ for (const [name, draw] of Object.entries({ city, radar, galaxy })) {
   for (const [mode, theme] of Object.entries(THEMES)) {
     const file = join(out, `${name}-${mode}.svg`)
     const svg = draw(data, theme)
-    if (/NaN|undefined/.test(svg)) throw new Error(`${file} has a broken value in it`)
+    // Stop before publishing a picture with a missing number or a stray < or & in it.
+    if (/NaN|undefined|<(?![a-zA-Z/])|&(?!(amp|lt|gt|quot);)/.test(svg)) throw new Error(`${file} has a broken value in it`)
     writeFileSync(file, svg)
     console.log(file, `${Math.round(svg.length / 1024)} KB`)
   }
