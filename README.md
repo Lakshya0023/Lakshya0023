@@ -35,6 +35,21 @@ Uptime:    shipping AI systems & hackathon builds
 
 <br/>
 
+<div align="center">
+
+<a href="https://lakshya-portfolio-two-psi.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/city-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/city-light.svg" width="100%" alt="My GitHub contributions drawn as a 3D city, where taller buildings are busier days" />
+</picture>
+</a>
+
+<sub>Every building is a day I shipped: the taller it is, the busier the day. Parks are rest days. The city rebuilds itself daily.</sub>
+
+</div>
+
+<br/>
+
 ## ✦ Featured work
 
 <table>
@@ -162,6 +177,24 @@ ask_me:     AI agents, Kubernetes, security tooling, Python backends
 <div align="center">
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/radar-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/radar-light.svg" width="49%" alt="Radar of my repositories, with the most recently updated ones nearest the centre" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/galaxy-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/galaxy-light.svg" width="49%" alt="My programming languages as a solar system, where a bigger planet means more code" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my contribution graph" />
+</picture>
+
+<details>
+<summary><b>More stats</b></summary>
+<br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
   <img src="./profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Contribution graph and profile details" />
 </picture>
@@ -175,10 +208,7 @@ ask_me:     AI agents, Kubernetes, security tooling, Python backends
   <img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="49%" alt="Top languages by commit" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Lakshya0023/Lakshya0023/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my contribution graph" />
-</picture>
+</details>
 
 </div>
 

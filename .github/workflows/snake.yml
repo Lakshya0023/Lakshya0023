@@ -1,5 +1,7 @@
-name: generate snake animation
+name: generate profile art
 
+# Draws the contribution city, project radar, code galaxy and snake, then puts them on the
+# output branch, where README.md loads them from. If any step fails, the last good pictures stay up.
 on:
   schedule:
     - cron: "0 0 * * *"   # runs once a day at midnight UTC
@@ -15,6 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
+      - name: draw the city, radar and galaxy
+        run: node art/build.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
